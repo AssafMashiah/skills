@@ -19,7 +19,7 @@ Read the company's site or description. Write down, and show the user:
 - **Category words:** what they would call this kind of product, including older names
 - **Market:** countries, languages, company size
 
-Ask only if the customer or the job is unclear. Ask which competitors they already know and which lost deals went elsewhere, but don't wait for the answer.
+If the company fits two categories, show both and say which one you search first, because the choice decides who the competitors are. Ask only if the customer or the job is unclear. Ask which competitors they already know and which lost deals went elsewhere, but don't wait for the answer.
 
 ## 2. Search from several directions
 

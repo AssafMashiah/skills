@@ -52,6 +52,12 @@ Skills for AI agents. A skill is a folder of instructions that an agent such as 
 |---|---|
 | [friday-product-manager](friday-product-manager/) | Runs a [Friday](https://friday.buildingis.art) workspace: plans sprints, creates and moves tasks, triages the backlog, writes one-pagers and keeps notebook pages in order. |
 
+### Write the code
+
+| Skill | What it does |
+|---|---|
+| [karpathy-guidelines](karpathy-guidelines/) | Keeps a coding agent from guessing, overbuilding and touching code it shouldn't. |
+
 ## Install
 
 1. [Download this repository](https://github.com/AssafMashiah/skills/archive/refs/heads/main.zip) and unzip it.
@@ -91,6 +97,7 @@ Ask in your own words, and the agent picks the skill. If you don't have everythi
 | founder-handover | "I do everything myself. What do I hand over first?" | Last week's tasks with rough times |
 | hire-automate-outsource | "Should we hire for this?" | The tasks, hours a week and budget |
 | friday-product-manager | "What's on my plate in Friday?" | A connected Friday account |
+| karpathy-guidelines | "Fix this bug and keep the diff small." | The code, and how to run its tests |
 
 `runway-map` and `unit-economics` run a small Python script and come with an example file in their `assets` folder.
 
@@ -108,15 +115,16 @@ Try it: "What's on my plate in Friday?"
 
 ## Install as a Claude Code plugin
 
-Add the marketplace once, then install either plugin or both:
+Add the marketplace once, then install the plugins you want:
 
 ```bash
 claude plugin marketplace add AssafMashiah/skills
 claude plugin install founder-skills@buildingisart
 claude plugin install friday-product-manager@buildingisart
+claude plugin install karpathy-guidelines@buildingisart
 ```
 
-`founder-skills` holds every skill except Friday's. `friday-product-manager` also sets up the Friday connection for you.
+`founder-skills` holds the skills for founders. `friday-product-manager` also sets up the Friday connection for you. `karpathy-guidelines` is for writing code.
 
 ## Work with me
 
@@ -128,7 +136,9 @@ I'm Assaf Mashiah. I help founders and teams move to an AI way of working, with 
 
 ## Credits
 
-The founder skills come from the [playbook on buildingis.art](https://www.buildingis.art/projects). These helped shape the rest, and no text is copied from them:
+The founder skills come from the [playbook on buildingis.art](https://www.buildingis.art/projects). `karpathy-guidelines` is adapted from [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) by forrestchang (MIT), based on a post by Andrej Karpathy, who did not write or endorse it.
+
+These helped shape the other skills, and no text is copied from them:
 
 - [Lean Canvas](https://leanspark.ai/learn/what-is-lean-canvas) by Ash Maurya, adapted from the Business Model Canvas by Strategyzer. The printable page `lean-canvas/assets/canvas.html` follows its layout and is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), not MIT.
 - [humanizer](https://github.com/blader/humanizer) by Siqi Chen

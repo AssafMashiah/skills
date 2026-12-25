@@ -15,6 +15,11 @@
       "name": "founder-skills",
       "source": "./",
       "category": "productivity"
+    },
+    {
+      "name": "karpathy-guidelines",
+      "source": "./karpathy-guidelines",
+      "category": "development"
     }
   ]
 }
