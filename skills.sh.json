@@ -1,0 +1,49 @@
+{
+  "groupings": [
+    {
+      "title": "Find the customer and the market",
+      "skills": [
+        "discovery-sprint",
+        "competitor-finder",
+        "lean-canvas",
+        "red-team",
+        "mvp-cut",
+        "investor-teardown"
+      ]
+    },
+    {
+      "title": "Win customers",
+      "skills": [
+        "gtm-planner",
+        "motion-picker",
+        "channel-test-sprint",
+        "marketing-rhythm",
+        "humanizer"
+      ]
+    },
+    {
+      "title": "Run the numbers",
+      "skills": [
+        "runway-map",
+        "unit-economics",
+        "pricing-reset",
+        "monthly-numbers"
+      ]
+    },
+    {
+      "title": "Run the company",
+      "skills": [
+        "founder-os",
+        "company-scorecard",
+        "founder-handover",
+        "hire-automate-outsource"
+      ]
+    },
+    {
+      "title": "Run the project",
+      "skills": [
+        "friday-product-manager"
+      ]
+    }
+  ]
+}
