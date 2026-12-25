@@ -1,5 +1,10 @@
 # Skills
 
+[![Validate](https://github.com/AssafMashiah/skills/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/AssafMashiah/skills/actions/workflows/validate.yml)
+[![skills.sh](https://skills.sh/b/AssafMashiah/skills)](https://skills.sh/AssafMashiah/skills)
+[![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757)](#install-as-a-claude-code-plugin)
+[![License: MIT](https://img.shields.io/github/license/AssafMashiah/skills)](LICENSE)
+
 Skills for AI agents. A skill is a folder of instructions that an agent such as Claude reads when a task calls for it.
 
 | Skill | What it does |
@@ -28,6 +33,19 @@ claude mcp add --transport http friday https://mcp.buildingis.art
 Then type `/mcp`, pick `friday`, choose **Authenticate** and approve. The steps for other apps are in Friday, under **Settings → Connectors**.
 
 Try it: "What's on my plate in Friday?"
+
+## Install as a Claude Code plugin
+
+This way you can update with one command, and the Friday connection is set up for you:
+
+```bash
+claude plugin marketplace add AssafMashiah/skills
+claude plugin install friday-product-manager@buildingisart
+```
+
+## Work with me
+
+I'm Assaf Mashiah. I help founders and teams move to an AI way of working, with skills and agents built around how they run. [See how we can work together](https://www.buildingis.art/services).
 
 ## License
 

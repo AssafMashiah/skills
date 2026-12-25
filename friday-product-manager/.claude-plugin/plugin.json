@@ -1,0 +1,22 @@
+{
+  "name": "friday-product-manager",
+  "displayName": "Friday Product Manager",
+  "version": "1.0.0",
+  "description": "Runs a Friday workspace from your agent: plans sprints, creates and moves tasks, triages the backlog and writes one-pagers. Connects the Friday MCP server for you.",
+  "author": {
+    "name": "Assaf Mashiah",
+    "url": "https://www.buildingis.art"
+  },
+  "homepage": "https://friday.buildingis.art",
+  "repository": "https://github.com/AssafMashiah/skills",
+  "license": "MIT",
+  "keywords": ["project-management", "sprint-planning", "backlog", "mcp", "friday"],
+  "supportUrl": "https://github.com/AssafMashiah/skills/issues",
+  "skills": ["./"],
+  "mcpServers": {
+    "friday": {
+      "type": "http",
+      "url": "https://mcp.buildingis.art"
+    }
+  }
+}

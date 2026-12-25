@@ -1,0 +1,15 @@
+{
+  "name": "buildingisart",
+  "description": "Skills by Assaf Mashiah for running a product and a company with AI agents.",
+  "owner": {
+    "name": "Assaf Mashiah",
+    "url": "https://www.buildingis.art"
+  },
+  "plugins": [
+    {
+      "name": "friday-product-manager",
+      "source": "./friday-product-manager",
+      "category": "productivity"
+    }
+  ]
+}
