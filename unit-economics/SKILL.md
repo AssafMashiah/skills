@@ -27,6 +27,8 @@ For one-time sales, use the margin of the first purchase and the number of repea
 python3 scripts/unit_economics.py types.json
 ```
 
+The same example is in [assets/example-types.json](assets/example-types.json), ready to copy:
+
 ```json
 [
   {"name": "Small clinics", "sales_marketing_cost": 12000, "customers_won": 20,

@@ -25,6 +25,8 @@ Write the inputs to a JSON file and run the script. It uses only the Python stan
 python3 scripts/runway.py cash.json
 ```
 
+The same example is in [assets/example-cash.json](assets/example-cash.json), ready to copy:
+
 ```json
 {
   "start": "2027-01-04",
