@@ -10,6 +10,11 @@
       "name": "friday-product-manager",
       "source": "./friday-product-manager",
       "category": "productivity"
+    },
+    {
+      "name": "founder-skills",
+      "source": "./",
+      "category": "productivity"
     }
   ]
 }

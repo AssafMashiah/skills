@@ -21,15 +21,16 @@ jobs:
         run: claude plugin validate --strict .
       - name: Validate each plugin
         run: |
-          for manifest in */.claude-plugin/plugin.json; do
+          for manifest in .claude-plugin/plugin.json */.claude-plugin/plugin.json; do
             claude plugin validate --profile directory "$(dirname "$(dirname "$manifest")")"
           done
-      - name: Check that every skill is in the marketplace
+      - name: Check that every skill is in a plugin
         run: |
           status=0
           for skill in */SKILL.md; do
             dir=$(dirname "$skill")
-            jq -e --arg p "./$dir" 'any(.plugins[]; .source == $p or ((.skills // []) | index($p)))' \
-              .claude-plugin/marketplace.json > /dev/null || { echo "::error::$dir is not in marketplace.json"; status=1; }
+            [ -f "$dir/.claude-plugin/plugin.json" ] && continue
+            jq -e --arg p "./$dir" '.skills | index($p)' .claude-plugin/plugin.json > /dev/null ||
+              { echo "::error::$dir is not in .claude-plugin/plugin.json"; status=1; }
           done
           exit $status

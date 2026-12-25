@@ -77,12 +77,15 @@ Try it: "What's on my plate in Friday?"
 
 ## Install as a Claude Code plugin
 
-This way you can update with one command, and the Friday connection is set up for you:
+Add the marketplace once, then install either plugin or both:
 
 ```bash
 claude plugin marketplace add AssafMashiah/skills
+claude plugin install founder-skills@buildingisart
 claude plugin install friday-product-manager@buildingisart
 ```
+
+`founder-skills` holds every skill except Friday's. `friday-product-manager` also sets up the Friday connection for you.
 
 ## Work with me
 
