@@ -63,6 +63,37 @@ Or, with [skills](https://github.com/vercel-labs/skills), which also installs in
 npx skills add AssafMashiah/skills
 ```
 
+In the Claude app, zip one skill folder and upload it. [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) shows where.
+
+## Use them
+
+Ask in your own words, and the agent picks the skill. If you don't have everything in the last column, start anyway: the skill asks for what is missing, or works with a guess and marks it.
+
+| Skill | Say something like | Bring |
+|---|---|---|
+| discovery-sprint | "Prepare ten customer interviews for my idea." | The idea, and interview notes if you have them |
+| competitor-finder | "Who are my competitors? Here is my site." | Your site or a description, and your market |
+| lean-canvas | "Make a lean canvas for this idea." | The idea in a few sentences |
+| red-team | "Red team this pitch." | The pitch, deck or plan |
+| mvp-cut | "Cut this roadmap to a six-week MVP." | The feature list or roadmap |
+| investor-teardown | "Take my deck apart." | The deck |
+| gtm-planner | "Build a 90-day go-to-market plan." | Price, customers so far, team hours, budget |
+| motion-picker | "How should we win our next customers?" | Your last ten customers and how they found you |
+| channel-test-sprint | "Plan a four-week test of three channels." | Customer, offer, budget and hours |
+| marketing-rhythm | "Organize our small marketing team." | The team, the revenue goal and who sells |
+| humanizer | "Make this post sound like me." | The text, and something you wrote yourself |
+| runway-map | "How long does our cash last?" | Bank balance, expected income and costs with dates |
+| unit-economics | "Do we make money on each customer?" | Sales cost, customers won, price, cost to serve, churn |
+| pricing-reset | "Should we raise our price?" | Price, customer, and what they pay today without you |
+| monthly-numbers | "Put this month on one page." | This month, last month and the plan |
+| founder-os | "Set up a weekly routine for our team." | A description of your current week |
+| company-scorecard | "Which numbers should we track?" | The yearly goal, the team, what you track now |
+| founder-handover | "I do everything myself. What do I hand over first?" | Last week's tasks with rough times |
+| hire-automate-outsource | "Should we hire for this?" | The tasks, hours a week and budget |
+| friday-product-manager | "What's on my plate in Friday?" | A connected Friday account |
+
+`runway-map` and `unit-economics` run a small Python script and come with an example file in their `assets` folder.
+
 ## Connect Friday
 
 The skill works through Friday's MCP server, so you need a Friday account. In Claude Code:

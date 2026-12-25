@@ -1,0 +1,12 @@
+{
+  "start": "2027-01-04",
+  "cash": 50000,
+  "safety_level": 15000,
+  "reaction_weeks": 4,
+  "items": [
+    {"name": "Acme retainer", "type": "in", "amount": 8000, "date": "2027-01-15", "every": "month", "customer": "Acme", "signed": true},
+    {"name": "New projects", "type": "in", "amount": 2000, "date": "2027-01-08", "every": "week"},
+    {"name": "Salaries", "type": "out", "amount": 21000, "date": "2027-01-10", "every": "month"},
+    {"name": "Yearly insurance", "type": "out", "amount": 6000, "date": "2027-02-20"}
+  ]
+}
