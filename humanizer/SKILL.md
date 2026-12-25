@@ -49,7 +49,7 @@ One sign means nothing, and people use all of these. Act on clusters, and on any
 - Let sentences have different lengths because the thoughts do, not to look varied.
 - Keep odd details, doubt, humor and strong opinions. They are the human part.
 - Don't replace one habit with another. A text full of short punchy fragments is also a pattern.
-- Leave good sentences alone. Changing less is better.
+- Leave good sentences alone. Changing less is better, and you should be able to say why each changed sentence changed. If the only reason is taste, put it back.
 
 **Before**
 > In today's fast-paced world, onboarding isn't just a process, it's a journey. Our new flow empowers teams to hit the ground running, unlocking productivity, collaboration, and growth.

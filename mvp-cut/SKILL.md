@@ -45,15 +45,17 @@ If more than a third of the items are MUST LEARN, the cut wasn't deep enough. Go
 | Item | Class | Why |
 |---|---|---|
 
-| Week | What ships | Who uses it | What we learn |
-|---|---|---|---|
+| Week | What ships | Who uses it | What we learn | Done when |
+|---|---|---|---|---|
 
 **Done by hand for now:** [task, who, hours a week]
 **Not doing, and when to look again:** [item, trigger]
 **After week six:** if [result], we [continue / change / stop]
 ```
 
-For the MUST LEARN items, offer user stories with acceptance criteria.
+"Done when" is a check that passes or fails, such as "a clinic books a visit without our help".
+
+For the MUST LEARN items, offer user stories with acceptance criteria of the same kind. For each one, name the simplest version that would still teach the lesson. No settings, roles or options until a customer needs them.
 
 ## Rules
 

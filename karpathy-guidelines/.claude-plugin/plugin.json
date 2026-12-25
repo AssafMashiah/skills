@@ -1,0 +1,15 @@
+{
+  "name": "karpathy-guidelines",
+  "displayName": "Karpathy Guidelines",
+  "version": "1.0.0",
+  "description": "Four rules that keep a coding agent from guessing, overbuilding and touching code it shouldn't. Adapted from andrej-karpathy-skills by forrestchang.",
+  "author": {
+    "name": "Assaf Mashiah",
+    "url": "https://www.buildingis.art"
+  },
+  "repository": "https://github.com/AssafMashiah/skills",
+  "license": "MIT",
+  "keywords": ["coding", "guidelines", "code-review", "refactoring"],
+  "supportUrl": "https://github.com/AssafMashiah/skills/issues",
+  "skills": ["./"]
+}

@@ -43,7 +43,7 @@ Numbered list. Each requirement is testable.
 
 ## Definition of done
 
-- [ ] … (the conditions that flip the task to `done`)
+- [ ] … (the conditions that flip the task to `done`; each one passes or fails, and says how to check it)
 
 ---
 

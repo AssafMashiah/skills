@@ -47,7 +47,10 @@ These rules apply unless the user overrides them:
 1. **For any task you create at priority `high` or `urgent`, draft a one-pager page before moving the task past `To Do`.** Fill in `assets/task-one-pager.md`, then call `friday_create_page` under the project's docs root, then `friday_attach_task_to_page`. Mention the page on the task in a comment, or add a line to the existing `descriptionMd`; never replace the description. If the person's role cannot create pages, put the one-pager in the task's description instead.
 2. **Confirm before destructive actions.** Soft-archive by default; ask before `*_delete_*` (hard-delete).
 3. **Prefer narrower filters over paging.** Pass `sprintId`, `assigneeUserId`, `priority`, `dueBefore`, `dueAfter` rather than paging through `limit` repeatedly.
-4. **Summarise, don't dump.** Group tasks by column or assignee when you show the user a list.
+4. **Change only what was asked.** Update the fields the user named and leave the rest. If you notice a stale status, a duplicate or a missing owner on the way, report it and don't tidy it up.
+5. **Give every task a check.** Write acceptance criteria that pass or fail ("export opens in Excel with all 12 columns", not "export works"). Before you move a task to done, compare the result with them. If you can't confirm one, say which.
+6. **Say which reading you chose.** If a request could mean two boards, sprints or tasks, show the candidates. Ask before you write to them, and just state your choice when you only read.
+7. **Summarise, don't dump.** Group tasks by column or assignee when you show the user a list.
 
 ## Tool quick reference
 
