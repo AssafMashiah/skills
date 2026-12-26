@@ -66,7 +66,7 @@ Prefer tests that ask for something: money, time, data, an introduction. Buildin
 2. Two or three sentences: is it coherent, and where is it weakest
 3. The top three guesses and the first test
 
-If the user wants something to print or present, fill in [assets/canvas.html](assets/canvas.html): replace every `{{PLACEHOLDER}}`, use `<li>` items inside the boxes, and escape `&`, `<` and `>` in the text. It is one self-contained landscape page. Keep its footer, which carries the license of the Lean Canvas layout (CC BY-SA 3.0).
+If the user wants something to print or present, make one landscape A4 page in the usual Lean Canvas layout. The top part has five equal columns: problem (with what they do today), solution above key metric, unique value proposition, unfair advantage above channels, and customer segment (with early adopters). Under them, costs take the left half and revenue the right half. Put the first test below. Add this footer, because the layout has its own license: "Lean Canvas by Ash Maurya, adapted from the Business Model Canvas (strategyzer.com). Licensed under CC BY-SA 3.0."
 
 When comparing ideas, put the canvases side by side and compare the weakest box of each. The better idea is the one whose biggest guess is cheaper to test, not the one with the nicer canvas.
 

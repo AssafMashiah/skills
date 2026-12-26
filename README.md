@@ -11,40 +11,40 @@ Skills for AI agents. A skill is a folder of instructions that an agent such as 
 
 | Skill | What it does |
 |---|---|
-| [discovery-sprint](discovery-sprint/) | Ten customer interviews in two weeks, ending in a one-page "What we heard" memo. |
-| [competitor-finder](competitor-finder/) | Finds real competitors with live research, dated sources and a check that each one is still active. |
-| [lean-canvas](lean-canvas/) | Fills in a Lean Canvas, marks what is proven and what is a guess, and tests the riskiest guess. |
-| [red-team](red-team/) | Attacks an idea or pitch like a skeptical investor and shows which claims hold it up. |
-| [mvp-cut](mvp-cut/) | Cuts a roadmap down to a six-week MVP that teaches one thing. |
-| [investor-teardown](investor-teardown/) | Rebuilds a pitch deck around one sentence, and finds the weakest and the missing slide. |
+| [discovery-sprint](buildingisart-playbook/skills/discovery-sprint/) | Ten customer interviews in two weeks, ending in a one-page "What we heard" memo. |
+| [competitor-finder](buildingisart-playbook/skills/competitor-finder/) | Finds real competitors with live research, dated sources and a check that each one is still active. |
+| [lean-canvas](buildingisart-playbook/skills/lean-canvas/) | Fills in a Lean Canvas, marks what is proven and what is a guess, and tests the riskiest guess. |
+| [red-team](buildingisart-playbook/skills/red-team/) | Attacks an idea or pitch like a skeptical investor and shows which claims hold it up. |
+| [mvp-cut](buildingisart-playbook/skills/mvp-cut/) | Cuts a roadmap down to a six-week MVP that teaches one thing. |
+| [investor-teardown](buildingisart-playbook/skills/investor-teardown/) | Rebuilds a pitch deck around one sentence, and finds the weakest and the missing slide. |
 
 ### Win customers
 
 | Skill | What it does |
 |---|---|
-| [gtm-planner](gtm-planner/) | A 90-day go-to-market plan with one segment, one motion, and a check that the team has the hours. |
-| [motion-picker](motion-picker/) | Chooses one main way to win customers for the next 90 days. |
-| [channel-test-sprint](channel-test-sprint/) | Tests three marketing channels in four weeks against a pass mark set in advance. |
-| [marketing-rhythm](marketing-rhythm/) | One goal, named owners and one weekly meeting for a small marketing team. |
-| [humanizer](humanizer/) | Edits English or Hebrew text to sound like its writer, without changing the facts. |
+| [gtm-planner](buildingisart-playbook/skills/gtm-planner/) | A 90-day go-to-market plan with one segment, one motion, and a check that the team has the hours. |
+| [motion-picker](buildingisart-playbook/skills/motion-picker/) | Chooses one main way to win customers for the next 90 days. |
+| [channel-test-sprint](buildingisart-playbook/skills/channel-test-sprint/) | Tests three marketing channels in four weeks against a pass mark set in advance. |
+| [marketing-rhythm](buildingisart-playbook/skills/marketing-rhythm/) | One goal, named owners and one weekly meeting for a small marketing team. |
+| [humanizer](buildingisart-playbook/skills/humanizer/) | Edits English or Hebrew text to sound like its writer, without changing the facts. |
 
 ### Run the numbers
 
 | Skill | What it does |
 |---|---|
-| [runway-map](runway-map/) | A 13-week cash forecast in three versions, with the last week you can still act. Includes a script. |
-| [unit-economics](unit-economics/) | Grow, fix or stop, for each customer type. Includes a script. |
-| [pricing-reset](pricing-reset/) | Sets a price from customer value and tests it on the next ten deals. |
-| [monthly-numbers](monthly-numbers/) | Turns the monthly accounts into one page and one decision. |
+| [runway-map](buildingisart-playbook/skills/runway-map/) | A 13-week cash forecast in three versions, with the last week you can still act. |
+| [unit-economics](buildingisart-playbook/skills/unit-economics/) | Grow, fix or stop, for each customer type. |
+| [pricing-reset](buildingisart-playbook/skills/pricing-reset/) | Sets a price from customer value and tests it on the next ten deals. |
+| [monthly-numbers](buildingisart-playbook/skills/monthly-numbers/) | Turns the monthly accounts into one page and one decision. |
 
 ### Run the company
 
 | Skill | What it does |
 |---|---|
-| [founder-os](founder-os/) | A two-hour weekly rhythm and a decision log for a small founding team. |
-| [company-scorecard](company-scorecard/) | Up to eight weekly numbers, each with an owner and a trigger. |
-| [founder-handover](founder-handover/) | Moves work off the founder, one task and one guide at a time. |
-| [hire-automate-outsource](hire-automate-outsource/) | Finds the right fix for overloaded work before opening a new role. |
+| [founder-os](buildingisart-playbook/skills/founder-os/) | A two-hour weekly rhythm and a decision log for a small founding team. |
+| [company-scorecard](buildingisart-playbook/skills/company-scorecard/) | Up to eight weekly numbers, each with an owner and a trigger. |
+| [founder-handover](buildingisart-playbook/skills/founder-handover/) | Moves work off the founder, one task and one guide at a time. |
+| [hire-automate-outsource](buildingisart-playbook/skills/hire-automate-outsource/) | Finds the right fix for overloaded work before opening a new role. |
 
 ### Run the project
 
@@ -61,7 +61,7 @@ Skills for AI agents. A skill is a folder of instructions that an agent such as 
 ## Install
 
 1. [Download this repository](https://github.com/AssafMashiah/skills/archive/refs/heads/main.zip) and unzip it.
-2. Copy the folders of the skills you want into `~/.claude/skills/` to have them everywhere, or into a project's `.claude/skills/` folder.
+2. Copy the folders of the skills you want (the founder skills are in `buildingisart-playbook/skills`) into `~/.claude/skills/` to have them everywhere, or into a project's `.claude/skills/` folder.
 
 Or, with [skills](https://github.com/vercel-labs/skills), which also installs into other agents:
 
@@ -99,7 +99,7 @@ Ask in your own words, and the agent picks the skill. If you don't have everythi
 | friday-product-manager | "What's on my plate in Friday?" | A connected Friday account |
 | karpathy-guidelines | "Fix this bug and keep the diff small." | The code, and how to run its tests |
 
-`runway-map` and `unit-economics` run a small Python script and come with an example file in their `assets` folder.
+`runway-map` and `unit-economics` come with an example file in their `assets` folder.
 
 ## Connect Friday
 
@@ -119,12 +119,12 @@ Add the marketplace once, then install the plugins you want:
 
 ```bash
 claude plugin marketplace add AssafMashiah/skills
-claude plugin install founder-skills@buildingisart
+claude plugin install buildingisart-playbook@buildingisart
 claude plugin install friday-product-manager@buildingisart
 claude plugin install karpathy-guidelines@buildingisart
 ```
 
-`founder-skills` holds the skills for founders. `friday-product-manager` also sets up the Friday connection for you. `karpathy-guidelines` is for writing code.
+`buildingisart-playbook` holds the 19 skills for founders. It was called `founder-skills` for its first day. `friday-product-manager` also sets up the Friday connection for you. `karpathy-guidelines` is for writing code.
 
 ## Work with me
 
@@ -140,7 +140,7 @@ The founder skills come from the [playbook on buildingis.art](https://www.buildi
 
 These helped shape the other skills, and no text is copied from them:
 
-- [Lean Canvas](https://leanspark.ai/learn/what-is-lean-canvas) by Ash Maurya, adapted from the Business Model Canvas by Strategyzer. The printable page `lean-canvas/assets/canvas.html` follows its layout and is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), not MIT.
+- [Lean Canvas](https://leanspark.ai/learn/what-is-lean-canvas) by Ash Maurya, adapted from the Business Model Canvas by Strategyzer. The layout that `lean-canvas` describes for a printed page is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), not MIT.
 - [humanizer](https://github.com/blader/humanizer) by Siqi Chen
 - [pm-skills](https://github.com/phuryn/pm-skills) by Paweł Huryn and [pm-skills](https://github.com/product-on-purpose/pm-skills) by product-on-purpose
 - [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) by Mohit Aggarwal

@@ -67,13 +67,7 @@ Compare the result with the original:
 - Is the writer as certain, as angry or as unsure as before?
 - Read it aloud. Would this person say it to this reader?
 
-For long texts or files, run the check script. It compares numbers, links, emails, quotations and inline code:
-
-```bash
-python3 scripts/check_facts.py original.txt edited.txt
-```
-
-It lists what went missing and what appeared. Each item is either a mistake to fix or a change you can explain. It can't judge meaning, so it doesn't replace reading.
+For long texts or files, don't trust your eye. List every number, link, email address, quotation and piece of inline code in the original and in the edited version, with code if you can run it, and compare the two lists. Treat 1,200 and 1200 as the same number, and remember that a quotation mark inside a Hebrew word is an acronym. Each item that went missing or appeared is either a mistake to fix or a change you can explain. The lists can't judge meaning, so they don't replace reading.
 
 ## What to give back
 

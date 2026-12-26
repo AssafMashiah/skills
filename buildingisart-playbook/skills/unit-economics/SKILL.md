@@ -23,11 +23,7 @@ For one-time sales, use the margin of the first purchase and the number of repea
 
 ## 2. Calculate
 
-```bash
-python3 scripts/unit_economics.py types.json
-```
-
-The same example is in [assets/example-types.json](assets/example-types.json), ready to copy:
+Write the inputs down in this form first. The same example is in [assets/example-types.json](assets/example-types.json).
 
 ```json
 [
@@ -44,7 +40,9 @@ The formulas, to show the user:
 - Lifetime in months = 1 ÷ monthly churn, limited to 36
 - Lifetime value = monthly margin × lifetime
 
-The limit exists because a young company can't know that customers stay for ten years. Change it with `--max-months`.
+The limit exists because a young company can't know that customers stay for ten years. Change it when the business has the history to prove a longer one.
+
+With no customers won there is no acquisition cost, so the verdict is "no data". Calculate with code if you can run it, and check your method on the example first: acquisition cost 600, monthly margin 105 (70%), payback 5.7 months, lifetime 25 months, lifetime value 2,625, which is 4.4 times the cost. The verdict is GROW.
 
 ## 3. Give a verdict
 
@@ -54,14 +52,14 @@ The limit exists because a young company can't know that customers stay for ten 
 | **FIX** | It makes money on each customer, and misses one of those |
 | **STOP** | The margin is zero or negative, or lifetime value is below acquisition cost |
 
-Three times and twelve months are common rules of thumb for subscriptions, not laws. Change them with `--min-ratio` and `--max-payback` when the business has a reason. A company with little cash needs a shorter payback than one that has just raised.
+Three times and twelve months are common rules of thumb for subscriptions, not laws. Change them when the business has a reason. A company with little cash needs a shorter payback than one that has just raised.
 
 STOP means stop spending to win more of them until something changes. It doesn't mean dropping the customers you have.
 
 ## 4. Explain it
 
 - One line per type: verdict and the reason
-- For each FIX, which single lever gets it to GROW, with the number it has to reach: price, cost to serve, churn or acquisition cost. Run the script again with that number to prove it.
+- For each FIX, which single lever gets it to GROW, with the number it has to reach: price, cost to serve, churn or acquisition cost. Calculate again with that number to prove it.
 - **The least reliable input,** and how to get a better one. With fewer than ten customers it is nearly always churn.
 - Where to put the next quarter
 

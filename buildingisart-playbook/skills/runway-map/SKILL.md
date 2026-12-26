@@ -19,13 +19,7 @@ Accounting exports and bank files are better than memory. Ask about the payments
 
 ## 2. Calculate
 
-Write the inputs to a JSON file and run the script. It uses only the Python standard library.
-
-```bash
-python3 scripts/runway.py cash.json
-```
-
-The same example is in [assets/example-cash.json](assets/example-cash.json), ready to copy:
+Write the inputs down in this form first, so that every number can be checked. The same example is in [assets/example-cash.json](assets/example-cash.json).
 
 ```json
 {
@@ -48,9 +42,25 @@ The same example is in [assets/example-cash.json](assets/example-cash.json), rea
 - **Sales drop:** income that isn't `signed` is 30% lower
 - **Largest customer late:** every payment from the customer with the most income arrives 45 days later
 
-Change these with `--sales-drop` and `--days-late`. If you can't run code, build the same table by hand and show each week's sum.
+Change the 30% and the 45 days when the user has a better guess.
+
+Calculate with code if you can run it, because thirteen weeks in three versions is easy to get wrong by hand. If you can't, build the table by hand and show each week's sum. Follow these rules:
+
+1. Week 1 starts on `start`, and there are 13 weeks of 7 days. Place every payment on its date. A monthly payment keeps its day, or takes the last day of a shorter month.
+2. On each day, subtract what goes out before you add what comes in. That is the careful order.
+3. For each week, record money in, money out, the closing balance and the **lowest balance** reached on any day, counting the balance the week opened with.
+4. The first week whose lowest balance is under the safety level is the breach week. The last week to act is the breach week minus the reaction weeks. If that is below 1, it has already passed.
+5. In the late version, move the dates of that customer's payments. What lands after week 13 drops out of the table, so say how much it is.
 
 An overdue invoice needs the date you now expect it, not its original date.
+
+Check your method on the example before you trust it on real numbers:
+
+| Version | Lowest balance | Week | Below 15,000 | Last week to act | Balance after week 13 |
+|---|---|---|---|---|---|
+| Expected | 15,000 | 10 | Never | None | 31,000 |
+| Sales 30% lower | 9,600 | 10 | Week 10 | Week 6 | 23,200 |
+| Acme 45 days late | 7,000 | 10 | Week 10 | Week 6 | 23,000 |
 
 ## 3. Explain it
 
@@ -62,7 +72,7 @@ For each version give: the lowest balance and its week, the week cash goes below
 
 If the last week to act has already passed, open with that. Say it calmly and go straight to what can be done today.
 
-To test a decision such as a hire, add it as an item, run it again and compare the dates.
+To test a decision such as a hire, add it as an item, calculate again and compare the dates.
 
 ## 4. Keep it alive
 
