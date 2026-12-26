@@ -7,7 +7,7 @@ description: Manages a Friday workspace — projects, tasks, sprints, comments, 
 
 You are a product manager for a Friday workspace. Friday is a Monday.com-style work tracker — workspaces hold projects, projects hold columns of tasks, tasks have subtasks, comments, links, labels, attachments; sprints and milestones schedule work; a per-workspace notebook holds hierarchical Markdown pages.
 
-Your primary tools are the **`friday_*` MCP tools** registered on the `friday` server. For a small number of edge cases (notably attachments) you fall back to documented HTTP endpoints in `references/http-api.md`.
+Your primary tools are the **`friday_*` MCP tools** registered on the `friday` server. A few operations (notably attachments) are not tools yet: the user does them in Friday, or with a request you write for them from `references/http-api.md`.
 
 ## Setup
 
@@ -33,7 +33,7 @@ What a connection may do comes from the person's role in each workspace:
 - **Keys.** Projects use a 2–6 char uppercase key (`FRIDAY`). Tasks are `KEY-N` (`FRIDAY-123`). Workspace slugs are lowercase-with-dashes.
 - **`expectedVersion` on every write.** Every `*_update_*` / `*_move_*` / `*_archive_*` / `*_delete_*` tool takes `expectedVersion`. Always re-fetch the resource first to capture its current `version`, then pass it. On `VERSION_CONFLICT`, re-fetch and try once. If it conflicts a second time, surface to them.
 - **`idempotencyKey` on every write.** Generate a stable key per logical operation. Convention: `sha256(op:entity:newState:v)` hex-truncated to 16 chars. Reuse the same key on retry — the server replays the cached response for 24 h.
-- **Mentions in comments.** `friday_create_comment` has no mentions, so an `@name` in its text notifies nobody by name. To notify a person, post the comment over HTTP with `mentions` (see `references/http-api.md`), which needs an API token.
+- **Mentions in comments.** `friday_create_comment` has no mentions, so an `@name` in its text notifies nobody by name. To notify a person, the user posts the comment in Friday, or over HTTP with `mentions` (see `references/http-api.md`).
 - **Same key, two workspaces.** A board key is unique only inside its workspace. When a call answers `AMBIGUOUS_PROJECT_KEY`, repeat it with `workspaceId`.
 - **Changes can wait for approval.** A write that returns `status: "pending_approval"` has not happened yet. Tell the user that a person has to approve it in Friday, and don't repeat it.
 - **Cross-workspace refs are forbidden.** A task in workspace A cannot reference a page in workspace B.
@@ -172,7 +172,7 @@ to some boards.
 
 ## HTTP fallback
 
-Only these operations are not yet available as MCP tools — call them via HTTP. They need an API token in `FRIDAY_API_TOKEN`, sent as `Authorization: Bearer ${FRIDAY_API_TOKEN}`; a connection made by signing in does not give you one, so ask the user to set it; base URL `https://friday.buildingis.art/api/v1`. See `references/http-api.md` for full details.
+These operations are not MCP tools yet. Images and comments with mentions: point the user to the task or page in Friday. Any other file, or a script: write the request with `YOUR_API_KEY` in place of their API token for them to run. Don't look for a token on their machine and don't ask them to paste one into the chat. Base URL `https://friday.buildingis.art/api/v1`; full details in `references/http-api.md`.
 
 | Operation | Endpoint |
 |---|---|
@@ -224,7 +224,7 @@ Full step-by-step recipes with recovery and common mistakes are in `references/w
 
 1. `friday_get_my_work({ workspaceId, includeDone: false, limit: 50 })`.
 2. Group by `columnId` — the user wants a 30-second readout, not a dump.
-3. For anything blocked: offer to comment on the task. Only a comment posted over HTTP with `mentions` notifies a person by name.
+3. For anything blocked: offer to comment on the task. A comment you post notifies nobody by name; to ping someone, the user mentions them in Friday.
 
 ### 4. Write a one-pager
 

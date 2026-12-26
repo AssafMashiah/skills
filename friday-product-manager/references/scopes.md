@@ -16,7 +16,7 @@ For apps that cannot sign in, the user creates a personal key under **Settings �
 
 ## API token
 
-For scripts, the HTTP fallback, or exact permissions.
+For scripts the user runs, requests to the HTTP API, or exact permissions.
 
 The Friday API token (`frdy_…`) carries an `ApiTokenScope[]` array. Each entry is one of:
 
@@ -82,7 +82,7 @@ Keep it in a secret manager. Never commit it.
 
 ### Using a key or token with the MCP server
 
-Add to `~/.claude.json` (Claude Code) or `.mcp.json` (project-scoped):
+Signing in is simpler and keeps no key in a file, so use this only for an app that cannot sign in. The user adds the server to that app's own settings and puts their key where it says `YOUR_API_KEY`:
 
 ```json
 {
@@ -90,15 +90,13 @@ Add to `~/.claude.json` (Claude Code) or `.mcp.json` (project-scoped):
     "friday": {
       "type": "http",
       "url": "https://mcp.buildingis.art",
-      "headers": { "Authorization": "Bearer ${FRIDAY_API_TOKEN}" }
+      "headers": { "Authorization": "Bearer YOUR_API_KEY" }
     }
   }
 }
 ```
 
-Set `FRIDAY_API_TOKEN` in the shell (or `.envrc`) so the interpolation resolves at startup.
-
-For Claude Code specifically, the recommended pattern is to put the token in the environment and reference it via `${FRIDAY_API_TOKEN}` so the secret never lands in source-controlled config.
+The user fills in the key, not the agent. Keep it in a settings file in the user's home folder, never in one that is committed to a repository such as a project's `.mcp.json`.
 
 ## Verifying the setup
 
@@ -109,14 +107,14 @@ After configuration, in a fresh Claude Code session:
 < friday_whoami
 > { userId, tokenName, scopes: [...], ratePerMinute, agent, agents }
 
-If it fails with `UNAUTH`, sign in again, or check that `FRIDAY_API_TOKEN` is set and the token was not revoked.
+If it fails with `UNAUTH`, sign in again, or check that the key in the app's settings is right and was not revoked.
 
 ## Rotating
 
-If the user asks to rotate:
+If the user asks to rotate, they:
 
 1. Mint a new token with the same scopes (Settings → API tokens).
-2. Replace `FRIDAY_API_TOKEN` everywhere it's set.
+2. Replace the old token everywhere it is used.
 3. Restart the agent host.
 4. Revoke the old token.
 
