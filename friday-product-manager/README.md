@@ -14,8 +14,9 @@ Then type `/mcp`, pick the Friday server and choose **Authenticate**. You need a
 ## What it connects to
 
 - The plugin adds one remote MCP server, `https://mcp.buildingis.art`. You sign in through the browser and choose which workspaces it may use. It can do only what your role in each workspace allows.
-- Uploading files and posting comments that notify people use Friday's web API at `https://friday.buildingis.art/api/v1`. These need an API token that you create yourself in Friday.
+- It never reads a key or token from your computer. Uploading files and posting comments that notify people are not tools yet: you add images and mentions in Friday, and for the rest your agent writes the API request for you to run with your own token.
 - Nothing is sent anywhere else, and the plugin runs no scripts or hooks.
+- What Friday stores and why is in its [privacy policy](https://friday.buildingis.art/privacy).
 
 The skill asks before it deletes anything for good.
 
