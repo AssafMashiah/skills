@@ -21,16 +21,24 @@ jobs:
         run: claude plugin validate --strict .
       - name: Validate each plugin
         run: |
-          for manifest in .claude-plugin/plugin.json */.claude-plugin/plugin.json; do
+          for manifest in */.claude-plugin/plugin.json; do
             claude plugin validate --profile directory "$(dirname "$(dirname "$manifest")")"
           done
-      - name: Check that every skill is in a plugin
+      - name: Check that every plugin and skill can be installed
         run: |
           status=0
+          for manifest in */.claude-plugin/plugin.json; do
+            dir=$(dirname "$(dirname "$manifest")")
+            jq -e --arg p "./$dir" 'any(.plugins[]; .source == $p)' .claude-plugin/marketplace.json > /dev/null ||
+              { echo "::error::$dir is not in marketplace.json"; status=1; }
+          done
           for skill in */SKILL.md; do
             dir=$(dirname "$skill")
-            [ -f "$dir/.claude-plugin/plugin.json" ] && continue
-            jq -e --arg p "./$dir" '.skills | index($p)' .claude-plugin/plugin.json > /dev/null ||
-              { echo "::error::$dir is not in .claude-plugin/plugin.json"; status=1; }
+            [ -f "$dir/.claude-plugin/plugin.json" ] || { echo "::error::$dir is not in a plugin"; status=1; }
           done
           exit $status
+      - name: Check for files that Anthropic's directory refuses
+        run: |
+          refused=$(git ls-files -- */ ':!.github' ':!.claude-plugin' |
+            grep -vE '\.(md|json|png|jpe?g|gif|webp)$|/LICENSE$' || true)
+          [ -z "$refused" ] || { echo "::error::Refused file types: $refused"; exit 1; }
