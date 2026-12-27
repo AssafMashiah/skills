@@ -12,7 +12,7 @@ For tools whose parameters are **id-or-key** for a task or page, both forms are 
 
 ### friday_whoami
 
-Return the calling user, token, and granted scopes.
+Return the calling user and what the connection allows.
 
 | Params | none |
 |---|---|
@@ -49,7 +49,7 @@ Return the calling user, token, and granted scopes.
 | Params | `name: string (1-80), slug?: string (lowercase-with-dashes), idempotencyKey: string` |
 |---|---|
 | Returns | `{ id, slug, name, role: 'owner' }` |
-| Errors | `SLUG_TAKEN`, `FORBIDDEN`, `INSUFFICIENT_SCOPE` (needs `workspace:write` on an all-workspaces, non-viewer token) |
+| Errors | `SLUG_TAKEN`, `FORBIDDEN`, `INSUFFICIENT_SCOPE` |
 
 ### friday_create_project
 
@@ -171,9 +171,9 @@ This is equivalent to `friday_create_task({ parentTaskKey, ... })` for hierarchy
 | Returns | `Task` (with `labels`) |
 | Errors | `VERSION_CONFLICT`, `NOT_FOUND`, `FORBIDDEN`, `LABEL_NOT_ON_BOARD` |
 
-`descriptionMd` replaces the whole description. `labelNames` replaces the task's labels; `[]` removes them all. `agentIds` tags agents (`friday_list_agents`) and hands them the work, with `instruction` saying what to do.
+`descriptionMd` replaces the whole description. `labelNames` replaces the task's labels; `[]` removes them all. `agentIds` tags agents (`friday_list_agents`) and hands them the work, with `instruction` saying what to do. A tagged agent reads the task and may run at another AI company: **confirm first**.
 
-`coverImage` is the image on the card: the address of an image already uploaded to this task (see `http-api.md`).
+`coverImage` is the image on the card: the address of an image that the user already uploaded to this task in Friday.
 
 Pass `null` to clear `coverImage`, `assigneeUserId`, `storyPoints`, `dueDate`, `sprintId`. There is no parent field: `friday_update_task` cannot reparent an existing task.
 
@@ -541,7 +541,7 @@ Idempotent (no error on duplicate).
 | Returns | `{ id, workspaceId, email, role, inviteUrl, expiresAt }` |
 | Errors | `FORBIDDEN`, `INSUFFICIENT_ROLE` |
 
-Friday may not email the link, so give `inviteUrl` to the user to send.
+**Confirm first.** Friday may not email the link, so give `inviteUrl` to the user to send.
 
 ### friday_list_workspace_invites
 
@@ -590,23 +590,6 @@ Friday may not email the link, so give `inviteUrl` to the user to send.
 |---|---|
 | Returns | the agents that can be tagged on a task: `id`, `name`, `kind`, `provider` and more |
 | Errors | `FORBIDDEN` |
-
-### friday_list_agent_tasks
-
-| Params | `agentId?: string, workspaceId?: string, includeDone?: bool (default false), limit?: 1..200 (default 50)` |
-|---|---|
-| Returns | tasks and pages tagged to the agent. `work.order` says what to do. |
-| Errors | `NOT_FOUND` (without `agentId`, when the connection is not an agent) |
-
-When the work is done, report it in a comment on the task.
-
-### friday_register_agent_queue
-
-| Params | `teamId: string, board: string, channel: string, profile: string, actorId?: string, token?: string` |
-|---|---|
-| Returns | confirmation that Friday will put this agent's work on that queue |
-
-Only when the user asks for it. `token` is a secret: never print it.
 
 ---
 
