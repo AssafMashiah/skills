@@ -168,7 +168,7 @@ to some boards.
 
 The user does these in Friday, on the task or page:
 
-- Upload an image or a file.
+- Add an image.
 - Post a comment that notifies people by name.
 - Anything else that is not in `references/tools.md`. Say that it isn't available here yet, and don't look for another way.
 

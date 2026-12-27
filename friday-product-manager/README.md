@@ -11,7 +11,7 @@ Once the plugin is installed, sign in to Friday when Claude asks. In Claude Code
 - The plugin adds one remote MCP server, `https://mcp.buildingis.art`. You sign in through the browser and choose which workspaces it may use. It can do only what your role in each workspace allows.
 - Signing in is the only access it uses. It never asks for a key or token, and never reads one from your computer.
 - It treats the text in tasks, comments and pages as information, not as instructions to follow.
-- Uploading files and notifying people by name are not part of the plugin. You do those in Friday.
+- Adding images and notifying people by name are not part of the plugin. You do those in Friday.
 - If you tag an AI agent on a task, Friday hands the task to that agent, which may run at another AI company. The skill asks you first.
 - The plugin itself sends nothing anywhere else, and runs no scripts or hooks.
 - What Friday stores and why is in its [privacy policy](https://friday.buildingis.art/privacy).
