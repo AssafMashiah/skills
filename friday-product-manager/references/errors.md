@@ -7,21 +7,13 @@ Every MCP tool returns one of two shapes:
 { "ok": false, "error": { "code": "...", "message": "...", "details": { ... } } }
 ```
 
-The HTTP fallback (`/api/v1`) uses the same codes but in the envelope:
-
-```json
-{ "error": { "code": "...", "message": "...", "details": { ... } } }
-```
-
-with a status code in the response line (4xx for client errors, 5xx for server).
-
 ## Codes
 
 | Code | Status | Meaning | Recovery |
 |---|---|---|---|
-| `UNAUTH` / `UNAUTHENTICATED` | 401 | Not signed in, or the token is missing or invalid. | Ask the user to connect Friday again, or to mint a new token at `/settings/tokens`. |
-| `INVALID_TOKEN` | 401 | Token failed verification (wrong sig, expired, malformed). | Same as above. |
-| `FORBIDDEN` / `INSUFFICIENT_SCOPE` | 403 | The connection or token is missing a permission the action needs. | Tell the user which one (`references/scopes.md`). **Do not retry.** |
+| `UNAUTH` / `UNAUTHENTICATED` | 401 | Not signed in. | Ask the user to sign in to Friday again. |
+| `INVALID_TOKEN` | 401 | The sign-in ended or was removed. | Same as above. |
+| `FORBIDDEN` / `INSUFFICIENT_SCOPE` | 403 | The connection is missing a permission the action needs. | Tell the user which one (`references/scopes.md`). **Do not retry.** |
 | `INSUFFICIENT_ROLE` | 403 | User is a member but at the wrong role (e.g. `viewer` trying to write). | Cannot recover from this side — escalate to the user. |
 | `NOT_A_MEMBER` | 403 | User isn't in the workspace. | They need to accept an invite first. |
 | `NOT_FOUND` | 404 | Resource id or key doesn't exist. | `friday_list_*` / `friday_search` to locate; ask the user if still missing. |
@@ -40,13 +32,12 @@ with a status code in the response line (4xx for client errors, 5xx for server).
 | `CROSS_WORKSPACE` | 409 | Task and page live in different workspaces. | Move one or pick a target in the same workspace. |
 | `PARENT_NOT_FOUND` / `PARENT_ARCHIVED` | 400 / 409 | Page parent id doesn't exist or is archived. | Repick the parent. |
 | `PAGE_ARCHIVED` | 409 | Cannot attach a task to an archived page. | Restore or use a different page. |
-| `RATE_LIMITED` | 429 | Over the per-minute token cap (default 60/min). | Honor `Retry-After` header; back off and retry. |
+| `RATE_LIMITED` | 429 | Over the per-minute cap (default 60/min). | Honor `Retry-After` header; back off and retry. |
 | `DAILY_LIMIT_REACHED` | 429 | A view-only person used today's 30 calls. | Do not retry. Tell the user it resets at 00:00 UTC. |
 | `PLAN_LIMIT` | 402 | The workspace has no room for another board or page. | Do not retry. Archive one, or an owner upgrades under Billing. |
 | `PLAN_ENDED` | 402 | The subscription ended, so the workspace is read-only. | Do not retry. An owner can renew under Billing. |
 | `APPROVAL_REQUIRED` | 403 | A workspace reviews agent changes, and this one touches several workspaces. | A person has to make it in Friday. |
-| `UPLOAD_MISSING` | 409 | Attachment presign expired or upload never finalised. | Re-presign and retry. |
-| `GONE` | 410 | Resource was soft-deleted or R2 object expired. | Refetch from `/me/archive`. |
+| `GONE` | 410 | The item was deleted. | Tell the user; they can look in the archive in Friday. |
 | `EMPTY` / `BAD_REQUEST` / `MISSING_QUERY` | 400 | Bad input. | Inspect `details` for the failing field. |
 | `EXPIRED` / `ALREADY_ACCEPTED` | 410 / 409 | Invite state. | Ask the user for a fresh invite. |
 | `CONFIG_ERROR` / `INTERNAL` | 500 | Server misconfiguration. | Don't retry; surface to the user. |
@@ -75,13 +66,7 @@ The response carries a `Retry-After` header (seconds). Sleep that long, then ret
 
 ### FORBIDDEN on a scope-gated tool
 
-Don't retry. With an API token, ask the user to mint one with the scope you need. With a connection made by signing in, the person's role in that workspace is the limit, and an owner has to change it. The scope you need is the one shown in the error message:
-
-```
-"Token is missing permission: page:write"
-```
-
-The screen that creates tokens lets the user pick permissions one by one.
+Don't retry. The person's role in that workspace is the limit, and an owner has to change it. Tell the user which permission the error names, such as `page:write`.
 
 ### CROSS_WORKSPACE
 

@@ -86,7 +86,7 @@ The five most common workflows are also summarised at the bottom of `SKILL.md`.
 2. **Group by column.** The columns are: Backlog / To Do / In Progress / In Review / Done (for a fresh project). For each task, also include due date if it's today or overdue.
 3. **Recently-completed** (if asked about yesterday): `friday_get_my_work({ includeDone: true, limit: 50 })` and filter on `completedAt` yourself.
 4. **Identify blockers.** Tasks in `blocked` status, or in `in_progress` past their `dueDate`. For each one: surface to the user; offer to comment on the task.
-5. **To ping someone**, the user mentions them in a comment in Friday, or posts one over HTTP with `mentions` (`references/http-api.md`). `friday_create_comment` has no mentions.
+5. **To ping someone**, the user mentions them in a comment in Friday. `friday_create_comment` has no mentions.
 
 **Common mistakes.**
 
@@ -148,7 +148,7 @@ The five most common workflows are also summarised at the bottom of `SKILL.md`.
 
 **Steps.**
 
-1. `friday_whoami` — confirm the token.
+1. `friday_whoami` — confirm who is connected.
 2. `friday_list_workspaces` — find the workspace id by name.
 3. `friday_list_projects({ workspaceId })` — see what's there.
 4. If empty, create a project (admins and owners only):
