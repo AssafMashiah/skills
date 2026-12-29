@@ -42,7 +42,7 @@ To install by hand, copy a skill's folder into your agent's skills folder. For C
 ## Where to start
 
 | Your situation | Start with | Then |
-|---|---|---|
+| --- | --- | --- |
 | We have a course project or a first idea | [startup-project-coach](buildingisart-playbook/skills/startup-project-coach/) | It guides you through every stage |
 | I need to know if the problem is real | [discovery-sprint](buildingisart-playbook/skills/discovery-sprint/) | [lean-canvas](buildingisart-playbook/skills/lean-canvas/) |
 | We are building too much | [mvp-cut](buildingisart-playbook/skills/mvp-cut/) | [red-team](buildingisart-playbook/skills/red-team/) |
@@ -64,7 +64,7 @@ Start even if you are missing something in the last column. The skill asks for i
 ### Find the customer and the market
 
 | Skill | What it does | Say something like | Bring |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [startup-project-coach](buildingisart-playbook/skills/startup-project-coach/) | Coaches a student or founder team from a first need to the final presentation, and asks for real interviews before solutions. | "We have a startup project. Where do we begin?" | What you noticed, and interview notes if you have them |
 | [discovery-sprint](buildingisart-playbook/skills/discovery-sprint/) | Ten customer interviews in two weeks, ending in a one-page "What we heard" memo. | "Prepare ten customer interviews for my idea." | The idea, and interview notes if you have them |
 | [competitor-finder](buildingisart-playbook/skills/competitor-finder/) | Finds real competitors with live research, dated sources and a check that each one is still active. | "Who are my competitors? Here is my site." | Your site or a description, and your market |
@@ -76,7 +76,7 @@ Start even if you are missing something in the last column. The skill asks for i
 ### Win customers
 
 | Skill | What it does | Say something like | Bring |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [gtm-planner](buildingisart-playbook/skills/gtm-planner/) | A 90-day go-to-market plan with one segment, one motion, and a check that the team has the hours. | "Build a 90-day go-to-market plan." | Price, customers so far, team hours, budget |
 | [motion-picker](buildingisart-playbook/skills/motion-picker/) | Chooses one main way to win customers for the next 90 days. | "How should we win our next customers?" | Your last ten customers and how they found you |
 | [channel-test-sprint](buildingisart-playbook/skills/channel-test-sprint/) | Tests three marketing channels in four weeks against a pass mark set in advance. | "Plan a four-week test of three channels." | Customer, offer, budget and hours |
@@ -86,7 +86,7 @@ Start even if you are missing something in the last column. The skill asks for i
 ### Run the numbers
 
 | Skill | What it does | Say something like | Bring |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [runway-map](buildingisart-playbook/skills/runway-map/) | A 13-week cash forecast in three versions, with the last week you can still act. | "How long does our cash last?" | Bank balance, expected income and costs with dates |
 | [unit-economics](buildingisart-playbook/skills/unit-economics/) | Grow, fix or stop, for each customer type. | "Do we make money on each customer?" | Sales cost, customers won, price, cost to serve, churn |
 | [pricing-reset](buildingisart-playbook/skills/pricing-reset/) | Sets a price from customer value and tests it on the next ten deals. | "Should we raise our price?" | Price, customer, and what they pay today without you |
@@ -95,7 +95,7 @@ Start even if you are missing something in the last column. The skill asks for i
 ### Run the company
 
 | Skill | What it does | Say something like | Bring |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [founder-os](buildingisart-playbook/skills/founder-os/) | A two-hour weekly rhythm and a decision log for a small founding team. | "Set up a weekly routine for our team." | A description of your current week |
 | [company-scorecard](buildingisart-playbook/skills/company-scorecard/) | Up to eight weekly numbers, each with an owner and a trigger. | "Which numbers should we track?" | The yearly goal, the team, what you track now |
 | [founder-handover](buildingisart-playbook/skills/founder-handover/) | Moves work off the founder, one task and one guide at a time. | "I do everything myself. What do I hand over first?" | Last week's tasks with rough times |
@@ -104,7 +104,7 @@ Start even if you are missing something in the last column. The skill asks for i
 ### Run the project
 
 | Skill | What it does | Say something like | Bring |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [friday-product-manager](friday-product-manager/) | Runs a [Friday](https://friday.buildingis.art) workspace: plans sprints, creates and moves tasks, triages the backlog, writes one-pagers and keeps notebook pages in order. | "What's on my plate in Friday?" | A connected Friday account |
 
 `runway-map` and `unit-economics` come with an example file in their `assets` folder.
@@ -126,7 +126,7 @@ Try it: "What's on my plate in Friday?"
 I'm Assaf Mashiah. I help founders and teams build products and move to an AI way of working. These skills are the methods I use. When you want a person in it with you, there are three ways to work together:
 
 | Service | What it is |
-|---|---|
+| --- | --- |
 | **Always-On Strategy Partner** | An embedded fractional CPO who challenges the roadmap and takes part in the decisions that matter. |
 | **Fractional CTO and Product Lead** | One senior owner for product, technology, customers and your move to AI. |
 | **Founding Builder** | A first builder who takes the product from idea to production and helps you win the first deals. |
@@ -138,7 +138,7 @@ I'm Assaf Mashiah. I help founders and teams build products and move to an AI wa
 Products I built and work I did for clients. [All projects, with the stories behind them](https://www.buildingis.art/projects).
 
 | Project | What it is |
-|---|---|
+| --- | --- |
 | [Friday](https://www.buildingis.art/lab/projects/friday) | Project management for teams that ship, where AI agents can work the board too. |
 | [SottoAI](https://www.buildingis.art/lab/projects/sotto-ai) | Continuous attacks on voice and chat AI agents, so teams find what breaks first. Client work. |
 | [Clinic Central](https://www.buildingis.art/lab/projects/clinic-central) | One workspace for a clinic, with AI that answers from the record. Client work, in progress. |

@@ -12,7 +12,7 @@ claude plugin install buildingisart-playbook@buildingisart
 ## Find the customer and the market
 
 | Skill | What it does |
-|---|---|
+| --- | --- |
 | [startup-project-coach](skills/startup-project-coach/) | Coaches a student or founder team from a first need to the final presentation, and asks for real interviews before solutions. |
 | [discovery-sprint](skills/discovery-sprint/) | Ten customer interviews in two weeks, ending in a one-page "What we heard" memo. |
 | [competitor-finder](skills/competitor-finder/) | Finds real competitors with live research, dated sources and a check that each one is still active. |
@@ -24,7 +24,7 @@ claude plugin install buildingisart-playbook@buildingisart
 ## Win customers
 
 | Skill | What it does |
-|---|---|
+| --- | --- |
 | [gtm-planner](skills/gtm-planner/) | A 90-day go-to-market plan with one segment, one motion, and a check that the team has the hours. |
 | [motion-picker](skills/motion-picker/) | Chooses one main way to win customers for the next 90 days. |
 | [channel-test-sprint](skills/channel-test-sprint/) | Tests three marketing channels in four weeks against a pass mark set in advance. |
@@ -34,7 +34,7 @@ claude plugin install buildingisart-playbook@buildingisart
 ## Run the numbers
 
 | Skill | What it does |
-|---|---|
+| --- | --- |
 | [runway-map](skills/runway-map/) | A 13-week cash forecast in three versions, with the last week you can still act. |
 | [unit-economics](skills/unit-economics/) | Grow, fix or stop, for each customer type. |
 | [pricing-reset](skills/pricing-reset/) | Sets a price from customer value and tests it on the next ten deals. |
@@ -43,7 +43,7 @@ claude plugin install buildingisart-playbook@buildingisart
 ## Run the company
 
 | Skill | What it does |
-|---|---|
+| --- | --- |
 | [founder-os](skills/founder-os/) | A two-hour weekly rhythm and a decision log for a small founding team. |
 | [company-scorecard](skills/company-scorecard/) | Up to eight weekly numbers, each with an owner and a trigger. |
 | [founder-handover](skills/founder-handover/) | Moves work off the founder, one task and one guide at a time. |
@@ -54,7 +54,7 @@ claude plugin install buildingisart-playbook@buildingisart
 Ask in your own words, and the agent picks the skill. If you don't have everything in the last column, start anyway: the skill asks for what is missing, or works with a guess and marks it.
 
 | Skill | Say something like | Bring |
-|---|---|---|
+| --- | --- | --- |
 | startup-project-coach | "We have a startup project. Where do we begin?" | What you noticed, and interview notes if you have them |
 | discovery-sprint | "Prepare ten customer interviews for my idea." | The idea, and interview notes if you have them |
 | competitor-finder | "Who are my competitors? Here is my site." | Your site or a description, and your market |
