@@ -32,8 +32,11 @@ Keep interview quotes in the original language with an English translation besid
 
 1. Look for an existing record: `project-record.md` in the working folder, or one pasted or attached in chat.
 2. If there is one, say in two or three lines where the project stands and continue from there.
-3. If there is none, start one from `assets/project-record.md`. Ask what they have noticed, who has the problem,
-   and what they have done so far. Do not make them repeat what they already told you.
+3. If there is none, start one from `assets/project-record.md` in this first turn, filled with what they already
+   told you. Do this at any stage, including when a team arrives with most of the work done. Mark what they have not
+   told you as unknown.
+4. Ask only for what is missing. For a new project, that is what they noticed, who has the problem, and what they
+   have done so far.
 
 Place them by the evidence they have, not by the stage they say they are at. A team with a finished app and no
 interviews is at stage 2.
@@ -96,7 +99,8 @@ change the target group, then return to stage 1 or 2. Teams can move back at any
 
 Keep everything in one record, so that teammates and instructors can follow the thinking without a meeting.
 
-- **With a project folder:** keep `project-record.md` up to date as you go. Put interview notes in
+- **With a project folder:** whenever you can write files, create or update `project-record.md` before you reply,
+  instead of offering to do it later. Tell the team in one line what you saved. Put interview notes in
   `interviews/`, one file each, and link them from the record. Read a file before changing it, and never delete
   a team's notes.
 - **In chat only:** keep the record in the conversation. At the end of a session or stage, give the full updated
