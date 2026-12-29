@@ -84,6 +84,18 @@ The plugin contains instructions and example data, with no scripts, hooks, MCP c
 
 Skills including `competitor-finder` and `red-team` may ask the host agent to search the web and open public pages using its available tools. Queries can include company or market context supplied by the user and are sent through the host's search service. The plugin does not specify a search provider.
 
+[Privacy](https://github.com/AssafMashiah/skills/blob/main/buildingisart-playbook/README.md#privacy)
+
+## Privacy
+
+This policy covers the Building is Art Playbook plugin itself. The hosting assistant and any search or website providers have their own policies and settings.
+
+The plugin is instructions and example data; it has no server or MCP connector. Users may provide venture details and interview notes to the host. The local record and web-search behavior are described in "What it runs and sends" above. Search queries may be sent to the host's search service and public pages may be fetched.
+
+Project records and interview notes written by the host remain in the user's working folder until the user changes or deletes them. The plugin does not set a retention period for the host or search providers; use their controls and policies for data they hold.
+
+Questions about the plugin can be raised through [GitHub issues](https://github.com/AssafMashiah/skills/issues).
+
 ## Help
 
 Report a problem in [GitHub issues](https://github.com/AssafMashiah/skills/issues).
