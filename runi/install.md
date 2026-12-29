@@ -4,11 +4,10 @@ Choose the app you use. If you are new to this, use the Claude app.
 
 ## Claude app
 
-1. [Download the skills](https://github.com/AssafMashiah/skills/archive/refs/heads/main.zip) and unzip the file.
-2. Open `buildingisart-playbook/skills` and zip the `startup-project-coach` folder.
-3. Upload the zip in Claude. [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) shows where.
+1. [Download the coach](https://github.com/AssafMashiah/skills/releases/latest/download/startup-project-coach.zip).
+2. Upload the zip in Claude. [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) shows where.
 
-Repeat steps 2 and 3 for any other skill you want.
+The [latest release](https://github.com/AssafMashiah/skills/releases/latest) has a zip for every other skill. To use ChatGPT or Gemini instead, follow [these steps](../README.md#claude-chatgpt-and-gemini-apps).
 
 ## Claude Code
 

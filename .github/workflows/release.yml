@@ -1,0 +1,29 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: [buildingisart-playbook/**, .github/workflows/release.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the zips once for each playbook version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(jq -r .version buildingisart-playbook/plugin.json)
+          if gh release view "v$version" > /dev/null 2>&1; then
+            echo "v$version is already released"
+            exit 0
+          fi
+          mkdir dist
+          (cd buildingisart-playbook/skills && for skill in *; do zip -qr "../../dist/$skill.zip" "$skill"; done)
+          (cd buildingisart-playbook && zip -qr ../dist/buildingisart-playbook-plugin.zip .)
+          gh release create "v$version" dist/*.zip --target "$GITHUB_SHA" --title "Playbook $version" \
+            --notes "One zip for each skill, to upload to Claude, ChatGPT or Gemini. The plugin zip holds all of them."
