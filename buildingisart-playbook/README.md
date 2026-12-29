@@ -78,7 +78,11 @@ Ask in your own words, and the agent picks the skill. If you don't have everythi
 
 ## What it runs and sends
 
-Nothing. The plugin is instructions and example data only: no scripts, no hooks and no server. `competitor-finder` and `red-team` ask the agent to search the web, using the tools it already has.
+The plugin contains instructions and example data, with no scripts, hooks, MCP connectors or server.
+
+`startup-project-coach` reads and creates or updates `project-record.md` and interview notes in the project folder when file access is available. In chat-only use, it returns the record for the user to save. It asks for initials or roles rather than interviewees' full names or contact details.
+
+Skills including `competitor-finder` and `red-team` may ask the host agent to search the web and open public pages using its available tools. Queries can include company or market context supplied by the user and are sent through the host's search service. The plugin does not specify a search provider.
 
 ## Help
 
