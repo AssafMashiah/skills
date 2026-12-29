@@ -2,6 +2,13 @@
 
 20 skills for founders, from the first customer interview to the weekly numbers. They come from the [playbook on buildingis.art](https://www.buildingis.art/projects) by Assaf Mashiah.
 
+## Install in Claude Code
+
+```bash
+claude plugin marketplace add AssafMashiah/skills
+claude plugin install buildingisart-playbook@buildingisart
+```
+
 ## Find the customer and the market
 
 | Skill | What it does |
@@ -76,6 +83,10 @@ Nothing. The plugin is instructions and example data only: no scripts, no hooks 
 ## Help
 
 Report a problem in [GitHub issues](https://github.com/AssafMashiah/skills/issues).
+
+## Work with me
+
+Want a person in it with you? See my [services](https://www.buildingis.art/services) and [projects](https://www.buildingis.art/projects).
 
 ## License and credits
 
