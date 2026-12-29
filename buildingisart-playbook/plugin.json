@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buildingisart-playbook",
+  "version": "1.4.0",
+  "description": "20 skills for founders: customer discovery, competitors, lean canvas, go-to-market, pricing, runway, unit economics and running a small company.",
+  "author": {
+    "name": "Assaf Mashiah",
+    "url": "https://www.buildingis.art"
+  },
+  "homepage": "https://www.buildingis.art/projects",
+  "repository": "https://github.com/AssafMashiah/skills",
+  "license": "MIT",
+  "keywords": [
+    "founders",
+    "startup",
+    "go-to-market",
+    "lean-canvas",
+    "pricing",
+    "runway"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Building is Art Playbook",
+        "shortDescription": "20 skills for founders",
+        "longDescription": "Free skills that teach an agent to do a founder's job properly: customer interviews, competitor research, Lean Canvas, go-to-market, pricing, cash runway, unit economics and handing work over. Each skill asks for what is missing and marks every guess. Instructions only: no scripts, no server and no account.",
+        "developerName": "Assaf Mashiah",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://www.buildingis.art/projects",
+        "defaultPrompt": [
+          "We have a startup project. Where do we begin?",
+          "How long does our cash last?",
+          "Cut this roadmap to a six-week MVP."
+        ],
+        "brandColor": "#4F2DF0",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "name": "buildingisart-playbook",
+  "displayName": "Building is Art Playbook",
+  "version": "1.4.0",
+  "description": "20 skills for founders: customer discovery, competitors, lean canvas, go-to-market, pricing, runway, unit economics and running a small company.",
+  "author": "Assaf Mashiah",
+  "icon": "assets/icon.png",
+  "category": "Business",
+  "exampleQueries": [
+    "We have a startup project. Where do we begin?",
+    "How long does our cash last?",
+    "Cut this roadmap to a six-week MVP."
+  ],
+  "apps": [],
+  "mcpServers": [],
+  "skills": [
+    "skills/channel-test-sprint/SKILL.md",
+    "skills/company-scorecard/SKILL.md",
+    "skills/competitor-finder/SKILL.md",
+    "skills/discovery-sprint/SKILL.md",
+    "skills/founder-handover/SKILL.md",
+    "skills/founder-os/SKILL.md",
+    "skills/gtm-planner/SKILL.md",
+    "skills/hire-automate-outsource/SKILL.md",
+    "skills/humanizer/SKILL.md",
+    "skills/investor-teardown/SKILL.md",
+    "skills/lean-canvas/SKILL.md",
+    "skills/marketing-rhythm/SKILL.md",
+    "skills/monthly-numbers/SKILL.md",
+    "skills/motion-picker/SKILL.md",
+    "skills/mvp-cut/SKILL.md",
+    "skills/pricing-reset/SKILL.md",
+    "skills/red-team/SKILL.md",
+    "skills/runway-map/SKILL.md",
+    "skills/startup-project-coach/SKILL.md",
+    "skills/unit-economics/SKILL.md"
+  ]
+}

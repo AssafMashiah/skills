@@ -37,6 +37,15 @@ jobs:
             [ -f "$dir/.claude-plugin/plugin.json" ] || { echo "::error::$dir is not in a plugin"; status=1; }
           done
           exit $status
+      - name: Check that the OpenAI and MiniMax manifests match the Claude one
+        run: |
+          cd buildingisart-playbook
+          version=$(jq -r .version .claude-plugin/plugin.json)
+          for manifest in plugin.json .minimax-plugin/plugin.json; do
+            [ "$(jq -r .version "$manifest")" = "$version" ] || { echo "::error::$manifest is not at $version"; exit 1; }
+          done
+          diff <(jq -r '.skills[]' .minimax-plugin/plugin.json | sort) <(ls skills/*/SKILL.md | sort) ||
+            { echo "::error::.minimax-plugin/plugin.json does not list every skill"; exit 1; }
       - name: Check for files that Anthropic's directory refuses
         run: |
           refused=$(git ls-files -- */ ':!.github' ':!.claude-plugin' |

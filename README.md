@@ -25,11 +25,40 @@ That gives you the 20 founder skills. If you use [Friday](https://friday.buildin
 claude plugin install friday-product-manager@buildingisart
 ```
 
-### Claude app
+### Claude, ChatGPT and Gemini apps
 
-1. [Download this repository](https://github.com/AssafMashiah/skills/archive/refs/heads/main.zip) and unzip it.
-2. Open `buildingisart-playbook/skills` and zip the folder of the skill you want.
-3. Upload the zip in Claude. [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) shows where.
+Download the zip of the skill you want from the [latest release](https://github.com/AssafMashiah/skills/releases/latest), then add it in your app:
+
+| App | How to add it |
+| --- | --- |
+| Claude | Upload the zip. [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) shows where. |
+| ChatGPT | Open **Plugins**, then **Skills**, and choose **Add**, then **Upload from your computer**. [ChatGPT's help page](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) lists the plans that have skills. |
+| Gemini | Unzip it. On the [Gemini](https://gemini.google.com) website open **Skills**, choose **Create**, then **Upload**, and pick the folder. [Gemini's help page](https://support.google.com/gemini/answer/17094296) has the details. |
+
+### OpenAI Codex
+
+```bash
+codex plugin marketplace add AssafMashiah/skills
+codex plugin add buildingisart-playbook@buildingisart
+```
+
+### Google Antigravity and Gemini CLI
+
+```bash
+npx skills add AssafMashiah/skills/buildingisart-playbook --skill '*' --agent antigravity-cli --global
+```
+
+For Gemini CLI:
+
+```bash
+gemini skills install https://github.com/AssafMashiah/skills.git --path buildingisart-playbook/skills
+```
+
+### MiniMax Code
+
+```bash
+npx skills add AssafMashiah/skills/buildingisart-playbook --skill '*' --agent minimax-code --global
+```
 
 ### Other agents
 
@@ -39,7 +68,7 @@ The [skills](https://github.com/vercel-labs/skills) installer asks which skills 
 npx skills add AssafMashiah/skills
 ```
 
-To install by hand, copy a skill's folder into your agent's skills folder. For Claude Code that is `~/.claude/skills/`, or `.claude/skills/` inside one project.
+To install by hand, copy a skill's folder into your agent's skills folder. Many agents read `~/.agents/skills/`.
 
 ## Where to start
 
