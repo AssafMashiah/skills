@@ -15,11 +15,6 @@
       "name": "buildingisart-playbook",
       "source": "./buildingisart-playbook",
       "category": "productivity"
-    },
-    {
-      "name": "karpathy-guidelines",
-      "source": "./karpathy-guidelines",
-      "category": "development"
     }
   ],
   "renames": {
