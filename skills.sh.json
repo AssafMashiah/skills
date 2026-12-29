@@ -3,6 +3,7 @@
     {
       "title": "Find the customer and the market",
       "skills": [
+        "startup-project-coach",
         "discovery-sprint",
         "competitor-finder",
         "lean-canvas",
@@ -43,12 +44,6 @@
       "title": "Run the project",
       "skills": [
         "friday-product-manager"
-      ]
-    },
-    {
-      "title": "Write the code",
-      "skills": [
-        "karpathy-guidelines"
       ]
     }
   ]
