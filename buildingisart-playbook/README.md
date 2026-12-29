@@ -1,11 +1,12 @@
 # Building is Art Playbook
 
-19 skills for founders, from the first customer interview to the weekly numbers. They come from the [playbook on buildingis.art](https://www.buildingis.art/projects) by Assaf Mashiah.
+20 skills for founders, from the first customer interview to the weekly numbers. They come from the [playbook on buildingis.art](https://www.buildingis.art/projects) by Assaf Mashiah.
 
 ## Find the customer and the market
 
 | Skill | What it does |
 |---|---|
+| [startup-project-coach](skills/startup-project-coach/) | Coaches a student or founder team from a first need to the final presentation, and asks for real interviews before solutions. |
 | [discovery-sprint](skills/discovery-sprint/) | Ten customer interviews in two weeks, ending in a one-page "What we heard" memo. |
 | [competitor-finder](skills/competitor-finder/) | Finds real competitors with live research, dated sources and a check that each one is still active. |
 | [lean-canvas](skills/lean-canvas/) | Fills in a Lean Canvas, marks what is proven and what is a guess, and tests the riskiest guess. |
@@ -47,6 +48,7 @@ Ask in your own words, and the agent picks the skill. If you don't have everythi
 
 | Skill | Say something like | Bring |
 |---|---|---|
+| startup-project-coach | "We have a startup project. Where do we begin?" | What you noticed, and interview notes if you have them |
 | discovery-sprint | "Prepare ten customer interviews for my idea." | The idea, and interview notes if you have them |
 | competitor-finder | "Who are my competitors? Here is my site." | Your site or a description, and your market |
 | lean-canvas | "Make a lean canvas for this idea." | The idea in a few sentences |
@@ -80,6 +82,7 @@ Report a problem in [GitHub issues](https://github.com/AssafMashiah/skills/issue
 [MIT](LICENSE). These helped shape some of the skills, and no text is copied from them:
 
 - [Lean Canvas](https://leanspark.ai/learn/what-is-lean-canvas) by Ash Maurya, adapted from the Business Model Canvas by Strategyzer. The layout that `lean-canvas` describes for a printed page is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), not MIT.
+- [Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) by Strategyzer, used by `startup-project-coach` along with the Lean Canvas
 - [humanizer](https://github.com/blader/humanizer) by Siqi Chen
 - [pm-skills](https://github.com/phuryn/pm-skills) by Paweł Huryn and [pm-skills](https://github.com/product-on-purpose/pm-skills) by product-on-purpose
 - [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) by Mohit Aggarwal
