@@ -8,6 +8,8 @@ Free skills that teach an AI agent to do a founder's job properly, from the firs
 
 [Install](#install) · [Where to start](#where-to-start) · [All skills](#all-skills) · [Work with me](#work-with-me) · [Projects](#projects)
 
+**Studying at Reichman University?** Start with the [student page](runi/).
+
 ## Install
 
 ### Claude Code
